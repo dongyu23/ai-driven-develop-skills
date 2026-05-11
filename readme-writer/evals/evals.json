@@ -1,0 +1,20 @@
+{
+  "skill_name": "readme-writer",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "我刚完成一个叫 'clipboard-sync' 的小工具，用 Go 写的。它能在同一网络下的多台电脑之间同步剪贴板内容。只需要在两台电脑上都运行这个程序就行，不需要任何配置。底层用的是 mDNS 自动发现 + gRPC 流式传输。我已经写好了代码，但还没写 README。帮我写一个英文 README，让看到这个项目的人能快速了解它是什么、怎么用。",
+      "expected_output": "一份结构完整的英文 README，包含项目简介、特性列表、快速开始（安装+使用）、技术栈等核心章节。"
+    },
+    {
+      "id": 1,
+      "prompt": "帮我看看这个 README，写得怎么样？能不能改进一下？项目地址就在当前目录。",
+      "expected_output": "对当前项目的 README 进行诊断分析，指出优点和可改进之处，并给出具体的修改建议或直接改进。"
+    },
+    {
+      "id": 2,
+      "prompt": "我 fork 了个 Sidekiq 类似的项目，用 Rust 重写了一遍，叫 Sidecar。它是一个后台任务队列，支持 Redis 和 Postgres 两种后端，性能比原版快 3 倍。主要特点是：支持重试、定时任务、Web Dashboard 监控、优先级队列。目前还在开发中，核心功能基本可用了，但 Dashboard 还没完全做好。帮我想个合适的 README 结构，然后用中文写出来。",
+      "expected_output": "一份中文 README，结构合理，包含项目简介、特性、快速开始、技术栈、Roadmap（标注 Dashboard 开发中）等。"
+    }
+  ]
+}
