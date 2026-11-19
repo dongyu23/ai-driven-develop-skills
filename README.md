@@ -67,7 +67,7 @@ ln -s /path/to/ai-driven-develop-skills/prd-generator .claude/skills/prd-generat
 | `module-developer` | 业务开发 | 先建模再拆解，从数据结构完整交付到前端 |
 | `capability-extender` | 能力扩展 | 新能力挂在核心外面，不改造核心、不破坏旧功能 |
 | `delivery-pipeline` | 测试部署 | 路由式按需加载：测试路径 / 部署路径 / 完整交付 |
-| `readme-writer` | 项目文档 | 黄金金字塔结构，安装命令+示例代码必须在第一屏 |
+| `readme-writer` | 项目文档 | 黄金金字塔结构（两轮 14 个高星样本互证）+ 三种流派 + 值得抄的 13 个手法 + 反模式 + 中文项目专场；安装命令+示例代码必须在第一屏 |
 
 ## 设计原则
 
